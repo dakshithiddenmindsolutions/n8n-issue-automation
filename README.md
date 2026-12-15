@@ -1,42 +1,49 @@
 # Project Overview
 
-The project provides a basic utility for calculating price discounts.
+The project provides a utility function for performing basic arithmetic multiplication.
 
 # File Description
 
-- **`discount.py`**: Contains the core logic for applying a percentage-based discount to a given price.
+- **`multiply.py`**: Contains the core logic for multiplying two values together.
 
 # Functions and Classes
 
 ## Functions
 
-- **`apply_discount(price, percent)`**: Calculates the final price after subtracting a specified percentage discount from the original price.
+- **`multiply(a, b)`**: Multiplies two inputs (`a` and `b`) and returns the resulting product.
 
 # Parameters and Return Values
 
-## `apply_discount(price, percent)`
+## `multiply(a, b)`
 
-### Parameters
-- **`price`** (int/float): The original price to be discounted.
-- **`percent`** (int/float): The discount percentage to apply.
-
-### Return Values
-- **`float` or `int`**: Returns the resulting price after the discount is applied (matching the numeric type behavior of the inputs).
+- **Parameters**:
+  - `a`: The first value to be multiplied.
+  - `b`: The second value to be multiplied.
+- **Returns**:
+  - The product of `a` and `b` (i.e., `a * b`). The exact return type depends on the types supported by the multiplication operator (`*`) for the provided arguments (e.g., integers, floats).
 
 # Dependencies
 
-The code relies solely on built-in Python functionality and requires no external dependencies.
+- No external libraries or third-party dependencies are required.
 
 # Code Usage Examples
 
 ```python
-from discount import apply_discount
+from multiply import multiply
 
-# Apply a 20% discount to a price of 100
-final_price = apply_discount(100, 20)
-print(final_price)  # Output: 80.0
+# Multiplying two integers
+result = multiply(4, 5)
+print(result)  # Output: 20
+
+# Multiplying floats
+result_float = multiply(2.5, 4.0)
+print(result_float)  # Output: 10.0
+
+# Multiplying a string and an integer (supported by Python's '*' operator)
+result_repeat = multiply("A", 3)
+print(result_repeat)  # Output: AAA
 ```
 
 # Important Notes
 
-- The function assumes standard numerical inputs for both `price` and `percent`. Passing invalid types will result in a `TypeError`.
+- The function relies entirely on Python's built-in `*` operator, meaning behavior is determined dynamically by the types of `a` and `b`.
