@@ -4,28 +4,28 @@ The project provides a basic utility for calculating price discounts.
 
 # File Description
 
-- **`discount.py`**: Contains the core logic for applying percentage-based discounts to a given price.
+- **`discount.py`**: Contains the core logic for applying a percentage-based discount to a given price.
 
 # Functions and Classes
 
-### Functions
+## Functions
 
-- **`apply_discount(price, percent)`**
-  - Calculates the final price after subtracting a specified percentage discount.
+- **`apply_discount(price, percent)`**: Calculates the final price after subtracting a specified percentage discount from the original price.
 
 # Parameters and Return Values
 
-### `apply_discount(price, percent)`
+## `apply_discount(price, percent)`
 
-- **Parameters:**
-  - `price` (int, float): The original price to be discounted.
-  - `percent` (int, float): The discount percentage to apply (e.g., `10` for 10%).
-- **Returns:**
-  - (int, float): The calculated final price after the discount is applied.
+### Parameters
+- **`price`** (int/float): The original price to be discounted.
+- **`percent`** (int/float): The discount percentage to apply.
+
+### Return Values
+- **`float` or `int`**: Returns the resulting price after the discount is applied (matching the numeric type behavior of the inputs).
 
 # Dependencies
 
-- The source code has no external or standard library dependencies.
+The code relies solely on built-in Python functionality and requires no external dependencies.
 
 # Code Usage Examples
 
@@ -39,5 +39,4 @@ print(final_price)  # Output: 80.0
 
 # Important Notes
 
-- The function assumes numerical inputs for both `price` and `percent`.
-- No input validation or boundary checking (e.g., negative prices or percentages greater than 100) is implemented in the source code.
+- The function assumes standard numerical inputs for both `price` and `percent`. Passing invalid types will result in a `TypeError`.
